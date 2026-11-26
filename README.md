@@ -4,7 +4,7 @@ A Laravel web app that a school librarian can use to manage books and record bor
 It tracks available copies, who borrowed a book, due dates, and whether a book is returned or overdue.
 
 **Group members:**
-- Leajane Escobilla 
+- Leajane Escobilla
 - Krishanen Mongaya
 - Jorel Laurente
 
@@ -58,3 +58,20 @@ php artisan serve
 ```
 
 Open with http://127.0.0.1:8000
+
+## Screenshots
+
+### Books List
+![Books List](screenshots/books.png)
+
+### Add Book
+![Add Book](screenshots/add-book.png)
+
+### Book Details
+![Book Details](screenshots/book-details.png)
+
+### Borrow a Book
+![Borrow a Book](screenshots/borrow.png)
+
+### Borrowing Log
+![Borrowing Log](screenshots/borrowing-log.png)
