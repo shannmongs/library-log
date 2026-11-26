@@ -57,7 +57,7 @@ php artisan migrate:fresh --seed
 php artisan serve
 ```
 
-Open with http://127.0.0.1:8000
+Open with [http://127.0.0.1:8000](http://127.0.0.1:8000/books)
 
 ## Screenshots
 
